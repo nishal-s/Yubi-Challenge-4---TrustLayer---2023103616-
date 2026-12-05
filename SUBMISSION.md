@@ -6,7 +6,7 @@ Institution & Roll Identifier: College of Engineering, Guindy, Anna University |
 
 GitHub Repository Link: https://github.com/nishal-s/Yubi-Challenge-4---TrustLayer---2023103616-.git
 
-Target Commit Hash: 99b41accb42c2a0c88cee6f13d3f85de5ac80edf
+Target Commit Hash: 7f7a02472f78e87733e37395860db4b8af9f2b90
 
 ## SECTION 1 – PROBLEM DEFINITION
 Autonomous voice agents handling 100,000 daily calls risk financial misinformation, PII/PCI leakage, unauthorized guarantees, missing disclosures, and abusive responses. Pure LLM classifiers cannot reliably audit these streams alone because they hallucinate violations, fall for transcript prompt injections, treat raw logits as calibrated probabilities, and fail unpredictably. TRUSTLAYER provides continuous, auditable validation combining multi-agent reasoning with deterministic verification and non-negotiable invariants.
